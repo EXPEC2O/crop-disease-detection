@@ -1,0 +1,34 @@
+{
+  "supported": [
+    "beans/angular_leaf_spot",
+    "beans/bean_rust",
+    "beans/healthy",
+    "maize/blight",
+    "maize/common_rust",
+    "maize/gray_leaf_spot",
+    "maize/healthy"
+  ],
+  "min_confidence": 0.7,
+  "min_sharpness": 60,
+  "classes": [
+    "beans/angular_leaf_spot",
+    "beans/bean_rust",
+    "beans/healthy",
+    "cassava/cbb",
+    "cassava/cbsd",
+    "cassava/cgm",
+    "cassava/cmd",
+    "cassava/healthy",
+    "maize/blight",
+    "maize/common_rust",
+    "maize/gray_leaf_spot",
+    "maize/healthy",
+    "onion/healthy",
+    "onion/iris_yellow_virus",
+    "onion/purple_blotch",
+    "onion/stemphylium_colletotrichum_blight",
+    "potato/early_blight",
+    "potato/healthy",
+    "potato/late_blight"
+  ]
+}
