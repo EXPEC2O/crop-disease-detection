@@ -1,0 +1,3 @@
+/run/media/expecto/0278a58a-be25-46b5-b535-778da29f5bee/ai-lab/classifier/cpp/build/CMakeFiles/trainer.dir
+/run/media/expecto/0278a58a-be25-46b5-b535-778da29f5bee/ai-lab/classifier/cpp/build/CMakeFiles/edit_cache.dir
+/run/media/expecto/0278a58a-be25-46b5-b535-778da29f5bee/ai-lab/classifier/cpp/build/CMakeFiles/rebuild_cache.dir
